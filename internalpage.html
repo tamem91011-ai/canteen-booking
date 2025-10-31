@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canteen Slot Booking — Book</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-badge">CS</span>
+        <span class="brand-name">Canteen Slots</span>
+      </div>
+      <nav class="menu">
+        <a class="menu-link" href="homepage.html">Home</a>
+        <a class="menu-link is-active" href="internalpage.html" aria-current="page">Book</a>
+        <a class="menu-link" href="homepage.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="container breadcrumb">
+      <a class="link" href="homepage.html">Home</a> <span class="crumb">›</span>
+      <span>Book a slot</span>
+    </section>
+
+    <section class="container grid-3">
+      <!-- 1. Choose location -->
+      <form class="card" aria-labelledby="locLegend">
+        <h2 id="locLegend">1. Choose location</h2>
+        <fieldset class="stack">
+          <label class="choice">
+            <input type="radio" name="loc" checked>
+            <span>Heating Area A</span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="loc">
+            <span>Heating Area B</span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="loc">
+            <span>Pickup Counter</span>
+          </label>
+        </fieldset>
+      </form>
+
+      <!-- 2. Pick a time -->
+      <section class="card">
+        <h2>2. Pick a time window</h2>
+        <div class="slot-grid">
+          <!-- Buttons are decorative in this prototype (no JS). Use :focus for highlight. -->
+          <button type="button" class="slot">12:05</button>
+          <button type="button" class="slot">12:10</button>
+          <button type="button" class="slot">12:15</button>
+          <button type="button" class="slot">12:20</button>
+          <button type="button" class="slot">12:25</button>
+          <button type="button" class="slot">12:30</button>
+          <button type="button" class="slot">12:35</button>
+          <button type="button" class="slot">12:40</button>
+          <button type="button" class="slot">12:45</button>
+        </div>
+        <p class="hint">Auto-release if no-show within first 2 minutes.</p>
+      </section>
+
+      <!-- 3. Confirm -->
+      <section class="card">
+        <h2>3. Confirm</h2>
+        <label class="stack">
+          <span class="label">Items (estimate)</span>
+          <select class="input">
+            <option>1 item</option>
+            <option>2 items</option>
+            <option>3 items</option>
+          </select>
+        </label>
+        <button class="btn btn-success full">Confirm slot</button>
+        <p class="hint">You’ll receive a reminder 10 minutes before your slot.</p>
+      </section>
+    </section>
+
+    <!-- Info blocks -->
+    <section class="container grid-2">
+      <article class="card">
+        <h3>Today’s Menu (sample)</h3>
+        <ul class="list">
+          <li>Chicken wrap — AED 15</li>
+          <li>Veggie pasta — AED 14</li>
+          <li>Fruit cup — AED 6</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Booking policies</h3>
+        <ul class="list">
+          <li>One active slot per student.</li>
+          <li>Arrive within 2 minutes of start.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <small>© <span id="year"></span> Canteen Slots</small>
+      <small>Prototype v1.0 · Student coursework</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

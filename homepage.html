@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Canteen Slot Booking — Home</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/favicon.png">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-badge">CS</span>
+        <span class="brand-name">Canteen Slots</span>
+      </div>
+      <nav class="menu">
+        <a class="menu-link is-active" href="homepage.html" aria-current="page">Home</a>
+        <a class="menu-link" href="internalpage.html">Book</a>
+        <a class="menu-link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / CTA -->
+  <main id="main" class="site-main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Beat the line. Book your canteen time.</h1>
+          <p class="muted">
+            5-minute windows, a simple grace period, and fair-use rules that keep queues short so students actually eat.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="internalpage.html">Book a slot</a>
+            <a class="btn btn-ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <ul class="hero-points">
+            <li><span class="tick">✓</span> 5-minute slots with a 2-minute grace</li>
+            <li><span class="tick">✓</span> One active slot per student</li>
+            <li><span class="tick">✓</span> Clear pickup / heating locations</li>
+            <li><span class="tick">✓</span> Chromebook-friendly layout</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three-step cards -->
+    <section id="how" class="container grid-3">
+      <article class="card">
+        <h2>1. Choose location</h2>
+        <p class="card-text">Select Heating Area A, Heating Area B, or the Pickup Counter.</p>
+      </article>
+
+      <article class="card">
+        <h2>2. Pick a time</h2>
+        <p class="card-text">Tap a 5-minute window that suits your break. Arrive within the grace period.</p>
+      </article>
+
+      <article class="card">
+        <h2>3. Confirm</h2>
+        <p class="card-text">Confirm your intended items. (Prototype preview — no data is collected.)</p>
+      </article>
+    </section>
+
+    <!-- Policies -->
+    <section class="container grid-2">
+      <article class="card">
+        <h3>Accessibility & Contingency</h3>
+        <ul class="list">
+          <li>Chromebook-ready layout with large tap targets.</li>
+          <li>If needed, staff can manually assign a slot.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Fairness Policies ⚖️</h3>
+        <ul class="list">
+          <li>One active slot per student to prevent stacking.</li>
+          <li>2-minute grace; missed arrivals release the slot.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Contact anchor -->
+    <section id="contact" class="container">
+      <article class="card">
+        <h3>Contact</h3>
+        <p class="muted">Questions? Email the canteen team:
+          <a class="link" href="mailto:canteen@booking.com">canteen@example.school</a>
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <small>© <span id="year"></span> Canteen Slots — student flow & fairness</small>
+    </div>
+  </footer>
+
+  <!-- no JS required; set year with plain HTML if you want -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
